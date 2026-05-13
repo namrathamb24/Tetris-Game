@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanilla JS Tetris</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        
+        <div class="sidebar left-panel">
+            <h2>TETRIS</h2>
+
+            <div class="info-box">
+                <p>Score</p>
+                <span id="score">0</span>
+            </div>
+
+            <div class="info-box">
+                <p>Level</p>
+                <span id="level">1</span>
+            </div>
+
+            <button id="start-btn">Start Game</button>
+            <button id="pause-btn">Pause</button>
+        </div>
+
+        <canvas id="gameCanvas" width="300" height="600"></canvas>
+
+        <div class="sidebar right-panel">
+            <h3>Next</h3>
+            <canvas id="nextCanvas" width="120" height="120"></canvas>
+
+            <div class="controls">
+                <h3>Controls</h3>
+                <p>← → Move</p>
+                <p>↑ Rotate</p>
+                <p>↓ Drop</p>
+                <p>Space Hard Drop</p>
+                <p>P Pause</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
